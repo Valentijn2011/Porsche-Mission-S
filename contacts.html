@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <video autoplay muted loop playsinline id="missionSVideo" aria-hidden="true">
+        <source src="Images/missionS.mp4" type="video/mp4">
+    </video>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contacts.html" class="focus">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+    <h1 class="logo">Contact</h1>
+    <div class="contact_pane">
+        <h2>Contact Information</h2>
+        <p>Email: <a href="mailto:info@porsche.nl">info@porsche.nl</a></p>
+        <p>Phone: <a href="tel:+31204911911">+31 20 491 1911</a></p>
+
+        <h2>Send us a message</h2>
+        <form class="contact-form" action="mailto:info@porsche.nl" method="post" enctype="text/plain">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Send message</button>
+            <p class="form-note">Your email app will open to send this message.</p>
+        </form>
+    </div>
+    <footer>
+        <p>&copy; 2026 Porsche Mission S. All rights reserved.</p>
+    </footer>
+</body>
+</html>
